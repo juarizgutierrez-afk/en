@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Enrique Marcelo – Retrospectiva do Semestre</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #07509e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      min-height: 400px;
+    }
+
+    nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    nav a {
+      margin: 10px;
+      padding: 10px 20px;
+      background: #961302b2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      background: #b30000;
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    img.perfil {
+      width: 220px;
+      border-radius: 50%;
+      display: block;
+      margin: 30px auto 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    img.imagem-jogo {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 30px auto;
+      border: 3px solid #ccc;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Enrique Marcelo</h1>
+    <p>"Understanding technology, chasing goals"</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showPage('inicio')">🏠 Início</a>
+    <a href="#" onclick="showPage('jogo')">🎮 Meu Jogo</a>
+    <a href="#" onclick="showPage('linha')">🗓 Linha do Tempo</a>
+  </nav>
+
+  <main>
+    <!-- Página Início -->
+    <section id="inicio" class="active">
+      <h2>Bem-vindo ao meu site</h2>
+      <img src="https://vcdn1-kinhdoanh.vnecdn.net/2024/09/23/developer-8829711-1280-8742-1727090987.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=dP0LBv9xu9YD3k9IS30pCA" alt="Foto de perfil" class="perfil">
+      <p>Esse site apresenta minha jornada no curso de Programação de Jogos Digitais. Aqui você encontrará meu jogo e uma linha do tempo com minhas atividades e reflexões.</p>
+    </section>
+
+    <!-- Página Jogo -->
+    <section id="jogo">
+      <h2>🎮 Jogo: Linha do Tempo do Semestre</h2>
+      <img src="imagens/jogo.png" alt="Print do jogo" class="imagem-jogo">
+      <p><strong>Descrição:</strong> Este mini game estilo runner representa minha jornada ao longo do semestre. Cada obstáculo simboliza uma atividade ou aprendizado importante.</p>
+      <p>O jogo foi feito com <strong>Phaser 3</strong> e programado em JavaScript.</p>
+      <p><strong>Frase final do jogo:</strong> <em>"Understanding technology, chasing goals"</em></p>
+      <!-- <a href="link-do-jogo.html" target="_blank">▶ Jogar agora</a> -->
+    </section>
+
+    <!-- Página Linha do Tempo -->
+    <section id="linha">
+      <h2>🗓 Linha do Tempo do Semestre</h2>
+      <h3>Atividades</h3>
+      <ul>
+        <li><strong>Semana 1:</strong> Sistemas Operacionais</li>
+        <li><strong>Semana 2:</strong> Metodologias Ágeis</li>
+        <li><strong>Semana 3:</strong> Pixel Art</li>
+        <li><strong>Semana 4:</strong> História dos Jogos Digitais 📜</li>
+        <li><strong>Semana 5:</strong> LibreSprite</li>
+        <li><strong>Semana 6:</strong> Game Design Document (GDD)</li>
+        <li><strong>Semana 7:</strong> Conhecendo o Computador 🖥️</li>
+      </ul>
+
+      <h3>Reflexão Final</h3>
+      <p>Comecei o semestre me sentindo confuso, pois era tudo novo. Mas aos poucos fui entendendo como a programação funciona e me apaixonei por criar coisas interativas.</p>
+      <p>Hoje, consigo montar jogos simples e sites completos. Esse projeto representa minha evolução como aluno e programador.</p>
+    </section>
+  </main>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll("section").forEach(sec => {
+        sec.classList.remove("active");
+      });
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
